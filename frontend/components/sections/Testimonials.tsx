@@ -52,7 +52,7 @@ export default function Testimonials() {
 
                 {/* Testimonial Text */}
                 <p className="text-slate-700 mb-6 italic">
-                  "{testimonial.testimonial_text}"
+                  &ldquo;{testimonial.testimonial_text}&rdquo;
                 </p>
 
                 {/* Author Info */}

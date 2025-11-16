@@ -1,0 +1,54 @@
+# Railway Ignore - Files not needed in production
+
+# Documentation
+*.md
+!README.md
+!RAILWAY-DEPLOYMENT.md
+
+# Git
+.git/
+.gitignore
+
+# Local development
+.env
+.env.local
+.env.*.local
+
+# Build artifacts (will be rebuilt)
+node_modules/
+.next/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test files
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Migrations (run separately)
+migrations/
+
+# Windows batch files
+*.bat
+
+# Docker (not needed on Railway)
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+# Factory.ai
+.factory/
