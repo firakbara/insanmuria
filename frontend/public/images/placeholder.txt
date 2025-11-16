@@ -1,0 +1,18 @@
+Image placeholders folder
+=========================
+
+Required images:
+- hero-yimbp.jpg (1920x1080)
+- logo-yimbp.png (200x200)
+
+Programs folder:
+- program-pendidikan.jpg (800x600)
+- program-sosial.jpg (800x600)
+- program-kemanusiaan.jpg (800x600)
+- program-ramadan.jpg (800x600)
+- program-lainnya.jpg (800x600)
+
+Gallery folder:
+- kegiatan1.jpg - kegiatan6.jpg (800x600)
+
+Note: Replace these with actual images before production deployment.

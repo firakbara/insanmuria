@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: yimbp_db
+    environment:
+      POSTGRES_DB: yimbp_db
+      POSTGRES_USER: yimbp_user
+      POSTGRES_PASSWORD: yimbp_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./migrations:/docker-entrypoint-initdb.d
+    ports:
+      - "5432:5432"
+    networks:
+      - yimbp_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U yimbp_user -d yimbp_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
+    driver: local
+
+networks:
+  yimbp_network:
+    driver: bridge
